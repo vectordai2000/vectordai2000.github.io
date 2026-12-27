@@ -4779,3 +4779,61 @@ h1, h2, h3, h4 {
     align-items: flex-start;
   }
 }
+
+/* Homepage news and 3-up project grid */
+.hm-news {
+  border-top: 1px solid var(--line);
+}
+
+.hm-news-item {
+  display: grid;
+  grid-template-columns: 92px minmax(0, 1fr);
+  gap: 4px 20px;
+  align-items: baseline;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.hm-news-date {
+  font-size: 0.82rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.hm-news-item p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--ink-2);
+}
+
+.hm-news-item a {
+  color: var(--accent-strong);
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 3px;
+}
+
+.hm-news-item a:hover {
+  text-decoration-color: currentColor;
+}
+
+.hm-project-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.hm-project-grid .project-card {
+  min-height: 0;
+}
+
+@media (max-width: 900px) {
+  .hm-project-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .hm-news-item {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+}
