@@ -5640,3 +5640,26 @@ body {
     border-radius: 18px;
   }
 }
+
+/* Project card: multiple links in the meta row (live demo + repo) */
+.project-meta .ext-links {
+  margin-left: auto;
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 14px;
+}
+
+.project-meta .ext-links a {
+  position: relative;
+  z-index: 2;
+  color: var(--accent-strong);
+  font-weight: 600;
+  transition: color 0.2s var(--ease);
+}
+
+.project-meta .ext-links a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
