@@ -4818,7 +4818,7 @@ h1, h2, h3, h4 {
 }
 
 .hm-project-grid {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 .hm-project-grid .project-card {
